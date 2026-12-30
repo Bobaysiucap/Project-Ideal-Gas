@@ -1,0 +1,1 @@
+var e=[{id:`air`,name:`Không khí`,rho0:1.2929,color:0x9fbdb2},{id:`hydro`,name:`Hydro`,rho0:.08987,color:0xd8c68a},{id:`co2`,name:`Carbon dioxide`,rho0:1.977,color:0xb38a6a}],t=(e,t)=>1/e.rho0*(1+t/273),n=(e,n)=>101325*t(e,n)/(273+n),r=(e,t=4)=>Number(e.toPrecision(t)).toString().replace(`.`,`,`);export{r as i,n,t as r,e as t};
